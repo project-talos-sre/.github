@@ -1,6 +1,6 @@
 <div align="center">
-  <a href="https://sec.ssu.ac.kr/">
-    <img src="https://raw.githubusercontent.com/project-talos-sre/.github/main/assets/soongsil-signature.png" width="560" alt="Soongsil University signature">
+  <a href="https://github.com/project-talos-sre">
+    <img src="https://raw.githubusercontent.com/project-talos-sre/.github/main/assets/talos-logo-1024.png" width="156" alt="Project Talos logo">
   </a>
   <h1>Project Talos</h1>
   <p><strong>Evidence-driven autonomous SRE agent for live incident diagnosis and mitigation.</strong></p>
@@ -37,5 +37,11 @@ The project includes the Talos agent, a reproducible SREGym evaluation harness, 
 | **Dongyoon Kwak** | Project member · Maintainer | [@wwwvwwvwwwwwvwwvw](https://github.com/wwwvwwvwwwwwvwwvw) |
 
 Read the complete project profile on the [Project Talos organization page](https://github.com/project-talos-sre).
+
+<p align="center">
+  <a href="https://sec.ssu.ac.kr/">
+    <img src="https://raw.githubusercontent.com/project-talos-sre/.github/main/assets/soongsil-signature.png" width="460" alt="Soongsil University signature">
+  </a>
+</p>
 
 > Project Talos is an independent student-led project by members of the Department of Information Security at Soongsil University. It is not an official publication or service of Soongsil University.
