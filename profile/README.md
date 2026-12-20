@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://sec.ssu.ac.kr/">
-    <img src="https://raw.githubusercontent.com/project-talos-sre/.github/main/assets/soongsil-emblem.jpg" width="156" alt="Soongsil University emblem">
+    <img src="https://raw.githubusercontent.com/project-talos-sre/.github/main/assets/soongsil-signature.png" width="560" alt="Soongsil University signature">
   </a>
   <h1>Project Talos</h1>
   <p><strong>Evidence-driven autonomous SRE agent for live incident diagnosis and mitigation.</strong></p>
