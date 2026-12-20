@@ -68,8 +68,8 @@ Our active engineering repositories are private while development and evaluation
 
 | Member | Role | GitHub |
 | --- | --- | --- |
-| **Oscar** | Project member · Maintainer | [@oscarjhk](https://github.com/oscarjhk) |
-| **Dongyoon** | Project member · Maintainer | [@wwwvwwvwwwwwvwwvw](https://github.com/wwwvwwvwwwwwvwwvw) |
+| **Jinho Kim** | Project member · Maintainer | [@oscarjhk](https://github.com/oscarjhk) |
+| **Dongyoon Kwak** | Project member · Maintainer | [@wwwvwwvwwwwwvwwvw](https://github.com/wwwvwwvwwwwwvwwvw) |
 
 ## Affiliation
 

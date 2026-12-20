@@ -33,8 +33,8 @@ The project includes the Talos agent, a reproducible SREGym evaluation harness, 
 
 | Member | Role | GitHub |
 | --- | --- | --- |
-| **Oscar** | Project member · Maintainer | [@oscarjhk](https://github.com/oscarjhk) |
-| **Dongyoon** | Project member · Maintainer | [@wwwvwwvwwwwwvwwvw](https://github.com/wwwvwwvwwwwwvwwvw) |
+| **Jinho Kim** | Project member · Maintainer | [@oscarjhk](https://github.com/oscarjhk) |
+| **Dongyoon Kwak** | Project member · Maintainer | [@wwwvwwvwwwwwvwwvw](https://github.com/wwwvwwvwwwwwvwwvw) |
 
 Read the complete project profile on the [Project Talos organization page](https://github.com/project-talos-sre).
 
